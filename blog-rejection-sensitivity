@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rejection Sensitivity | Neurokind</title>
+  <meta name="description" content="Why criticism, exclusion, or the possibility of being disliked can feel intensely painful for neurodivergent people.">
+  <meta property="og:title" content="Rejection Sensitivity | NeuroKind">
+  <meta property="og:description" content="Why criticism, exclusion, or the possibility of being disliked can feel intensely painful for neurodivergent people.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://aneurokind.org/blog-rejection-sensitivity.html">
+  <meta property="og:site_name" content="NeuroKind">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Rejection Sensitivity | NeuroKind">
+  <meta name="twitter:description" content="Why criticism, exclusion, or the possibility of being disliked can feel intensely painful for neurodivergent people.">
+  <link rel="stylesheet" href="styles.css">
+  <script data-goatcounter="https://neurokind.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">NeuroKind</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#resources">Resources</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="donate.html">Donate</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header" style="background:#e0b0ff">
+    <p style="font-size:0.95rem;color:var(--text-light);margin-bottom:8px">May 13, 2026 · Perspective</p>
+    <h1>Rejection Sensitivity</h1>
+    <p>Why criticism, exclusion, or the possibility of being disliked can feel intensely painful for neurodivergent people.</p>
+  </header>
+
+  <section style="max-width:720px">
+    <p>Have you ever wondered why every hint of rejection feels like a slap to the face? Me too. For many with ADHD or autism, criticism, exclusion, or even the possibility of being disliked can feel painfully intense. This experience is often called rejection sensitivity.</p>
+
+    <p>Rejection sensitivity is the intense emotional reaction that can happen when someone feels criticized, excluded, disliked, or afraid they have disappointed another person. Sometimes the rejection is obvious. Other times, it might be something small, such as a short text reply, a changed tone of voice, or not being invited somewhere.</p>
+
+    <ul>
+      <li>Someone can say, "Can I talk to you later?" and your mind jumps to, "They're mad at me."</li>
+      <li>A friend replies with "ok" instead of their usual tone, and you replay the entire conversation.</li>
+      <li>A professor or supervisor gives constructive feedback, but it feels like proof that you are failing.</li>
+      <li>You avoid posting, applying, asking questions, or initiating plans because rejection feels unbearable.</li>
+    </ul>
+
+    <p>Researchers are still studying exactly why rejection sensitivity shows up so strongly in some neurodivergent people. One possibility is that emotion regulation differences make the reaction more intense. Another is lived experience: many neurodivergent people grow up receiving frequent correction, criticism, or social rejection for traits they may not be able to simply "turn off". Over time, the brain may become quicker to scan for signs of disapproval (Rowney-Smith et al., 2026).</p>
+
+    <p>Some examples of this are:</p>
+
+    <ul>
+      <li>People-pleasing</li>
+      <li>Over-apologizing</li>
+      <li>Avoidance</li>
+      <li>Masking feelings</li>
+      <li>Pulling away from relationships</li>
+      <li>Perfectionism</li>
+      <li>Hesitating to try new things</li>
+    </ul>
+
+    <p>The 2026 ADHD study specifically found that participants described withdrawing from others and masking their emotions, which often led to loneliness (Rowney-Smith et al., 2026). While much of the current research has focused on ADHD, emerging work also suggests that autistic people may experience rejection sensitivity in intense and meaningful ways.</p>
+
+    <p>Rejection sensitivity does not mean someone is dramatic, immature, or weak. It means their emotional response to disapproval may be faster, sharper, and harder to settle. Understanding that can create more compassion — not only from others, but from ourselves.</p>
+
+    <p>Personally, I keep a poster in my room that states the things I can and cannot control. This is used as a gentle reminder that I can't control if someone likes or dislikes me, what others think, how others react, what other people say or do, etc.</p>
+
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.4rem">Citations</h2>
+    <p style="font-size:0.9rem;color:var(--text-light)">Rowney-Smith, A., Sutton, B., Quadt, L., & Eccles, J. A. (2026). The lived experience of rejection sensitivity in ADHD: A qualitative exploration. <em>PLOS ONE</em>, 21(1), e0314669. <a href="https://doi.org/10.1371/journal.pone.0314669">https://doi.org/10.1371/journal.pone.0314669</a></p>
+
+    <div style="margin-top:48px;padding-top:24px;border-top:1px solid var(--bg-alt)">
+      <h3 style="color:var(--primary);font-size:1.2rem;margin-bottom:16px">Related posts</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+        <a href="blog-executive-dysfunction.html" style="text-decoration:none;color:inherit;display:block;background:var(--white);border-radius:var(--radius-sm);padding:20px;box-shadow:var(--shadow);transition:var(--transition)">
+          <h4 style="font-size:1rem;color:var(--primary);margin-bottom:4px">Executive Dysfunction Isn't Laziness</h4>
+          <p style="font-size:0.85rem;color:var(--text-light)">What the wall of awful actually feels like.</p>
+        </a>
+        <a href="blog-finding-calm.html" style="text-decoration:none;color:inherit;display:block;background:var(--white);border-radius:var(--radius-sm);padding:20px;box-shadow:var(--shadow);transition:var(--transition)">
+          <h4 style="font-size:1rem;color:var(--primary);margin-bottom:4px">Finding Calm in the Chaos</h4>
+          <p style="font-size:0.85rem;color:var(--text-light)">Gentle routines for overwhelming days.</p>
+        </a>
+        <a href="blog-late-diagnosis-women.html" style="text-decoration:none;color:inherit;display:block;background:var(--white);border-radius:var(--radius-sm);padding:20px;box-shadow:var(--shadow);transition:var(--transition)">
+          <h4 style="font-size:1rem;color:var(--primary);margin-bottom:4px">Late Diagnosis in Women</h4>
+          <p style="font-size:0.85rem;color:var(--text-light)">The weight of a diagnosis that came late.</p>
+        </a>
+      </div>
+    </div>
+    <div class="newsletter-section" style="margin-top:48px">
+      <h3>Get posts by email</h3>
+      <p>Subscribe to the NeuroKind newsletter for new blog posts, news, and community updates.</p>
+      <form action="https://buttondown.email/api/emails/embed-subscribe/neurokindsam" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.email/neurokindsam', 'popupwindow')" class="newsletter-form">
+        <input type="email" name="email" placeholder="you@example.com" required>
+        <input type="submit" value="Subscribe">
+      </form>
+    </div>
+    <div style="margin-top:40px;padding-top:24px;border-top:1px solid var(--bg-alt);display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <span style="color:var(--text-light);font-size:0.95rem">Share this post:</span>
+      <a href="https://twitter.com/intent/tweet?text=Rejection%20Sensitivity&amp;url=https://aneurokind.org/blog-rejection-sensitivity.html&amp;via=neurokindsam" class="social-link" target="_blank" rel="noopener">Twitter / X</a>
+      <a href="https://facebook.com/sharer/sharer.php?u=https://aneurokind.org/blog-rejection-sensitivity.html" class="social-link" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tumblr.com/share/link?url=https://aneurokind.org/blog-rejection-sensitivity.html&amp;name=Rejection%20Sensitivity" class="social-link" target="_blank" rel="noopener">Tumblr</a>
+      <a href="https://reddit.com/submit?title=Rejection%20Sensitivity&amp;url=https://aneurokind.org/blog-rejection-sensitivity.html" class="social-link" target="_blank" rel="noopener">Reddit</a>
+    </div>
+    <a href="blog.html" class="hero-btn" style="display:inline-block;margin-top:40px">&larr; Back to Blog</a>
+  </section>
+
+  <section class="kindness-section">
+    <p class="kindness-text">💗 Let's all be kind!</p>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <ul class="footer-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="footer-socials">
+        <a href="https://tiktok.com/@neurokindsam" class="social-link" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://instagram.com/xneurokindx" class="social-link" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://twitter.com/neurokindsam" class="social-link" target="_blank" rel="noopener">Twitter / X</a>
+        <a href="https://youtube.com/@neurokindsam" class="social-link" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.reddit.com/r/NeuroKind/" class="social-link" target="_blank" rel="noopener">Reddit</a>
+        <a href="https://discord.gg/rpHxVerKh" class="social-link" target="_blank" rel="noopener">Discord</a>
+      </div>
+      <p class="footer-copy">2026 NeuroKind. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
