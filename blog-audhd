@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuDHD: When Autism and ADHD Collide | Neurokind</title>
+  <meta name="description" content="Living with both autism and ADHD means craving routine while needing novelty. Here's what AuDHD actually feels like and how to work with both brains.">
+  <meta property="og:title" content="AuDHD: When Autism and ADHD Collide | NeuroKind">
+  <meta property="og:description" content="Living with both autism and ADHD means craving routine while needing novelty. Here's what AuDHD actually feels like and how to work with both brains.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://aneurokind.org/blog-audhd.html">
+  <meta property="og:site_name" content="NeuroKind">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AuDHD: When Autism and ADHD Collide | NeuroKind">
+  <meta name="twitter:description" content="Living with both autism and ADHD means craving routine while needing novelty. Here's what AuDHD actually feels like and how to work with both brains.">
+  <link rel="stylesheet" href="styles.css">
+  <script data-goatcounter="https://neurokind.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">NeuroKind</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#resources">Resources</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="donate.html">Donate</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header" style="background:#e0b0ff">
+    <p style="font-size:0.95rem;color:var(--text-light);margin-bottom:8px">May 4, 2026 · Perspective</p>
+    <h1>AuDHD: When Autism and ADHD Collide</h1>
+    <p>The push-pull of craving routine while needing novelty — and learning to make peace with both.</p>
+  </header>
+
+  <section style="max-width:720px">
+    <p>Imagine needing a strict schedule to function and also finding schedules suffocating. Imagine wanting nothing more than a quiet, predictable day — and then spending that entire day bored and restless. Imagine having a brain that demands routine and simultaneously cannot stick to one.</p>
+
+    <p>That is AuDHD. And if you live with it, you already know how exhausting the contradiction can be.</p>
+
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.6rem">What AuDHD actually means</h2>
+    <p>AuDHD isn't a formal diagnosis — it's the term the community uses for having both autism and ADHD. And it's surprisingly common. Studies estimate that 30–50% of autistic people also have ADHD, and a significant percentage of people with ADHD are also autistic. Yet the two conditions were only allowed to be diagnosed together starting in 2013 with the DSM-5. Before that, they were considered mutually exclusive.</p>
+    <p>This means a lot of people grew up knowing something was going on but never getting the full picture. Diagnosed with ADHD but the sensory sensitivities and social exhaustion didn't make sense. Diagnosed autistic but the impulsivity and constant need for stimulation didn't fit the stereotype. Getting both diagnoses — or realizing you have both — can feel like finally finding the instruction manual for a machine you've been operating blind.</p>
+
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.6rem">The push-pull</h2>
+    <p>The core tension of AuDHD is this: your autistic brain craves structure, routine, and predictability. Your ADHD brain craves novelty, stimulation, and spontaneity. These are not compatible needs. And trying to satisfy both at the same time can feel impossible.</p>
+    <p>You build a perfect routine. You follow it for three days. Then the ADHD side rebels — you're bored, you're restless, you need something new. So you abandon the routine. And then the autistic side panics because the structure is gone. You feel unmoored, anxious, unable to function without the routine you just threw away.</p>
+    <p>This cycle repeats endlessly. Build routine. Get bored. Abandon routine. Panic. Rebuild routine. Repeat.</p>
+    <p>It's not a character flaw. It's two different neurological profiles in one brain, each asking for opposite things. You're not failing at either — you're trying to hold both.</p>
+
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.6rem">What AuDHD looks like day to day</h2>
+    <ul>
+      <li><strong>Hyperfocus that swings between special interests.</strong> You dive into an interest intensely for weeks, then suddenly drop it and move to something completely new. The ADHD loves the novelty. The autism feels unsettled until the new interest becomes the next deep focus.</li>
+      <li><strong>Social contradictions.</strong> You need deep, meaningful connection and you need to be alone. You info-dump enthusiastically and then go nonverbal. You crave understanding but find people exhausting.</li>
+      <li><strong>Sensory chaos.</strong> You're hypersensitive to sound, light, and texture — but you also seek intense sensory input like loud music, spicy food, or fast movement. Your sensory needs flip depending on the day, the energy level, the environment.</li>
+      <li><strong>Executive dysfunction meets perfectionism.</strong> You want to do things the "right" way (autistic detail-orientation) but struggle to start or finish anything (ADHD executive dysfunction). So a lot of things never get done because you can't do them perfectly and you can't do them halfway.</li>
+      <li><strong>Emotional intensity.</strong> Both autism and ADHD come with emotional dysregulation, but in different ways. Together, they can create extreme emotional highs and lows — deep passion, deep distress, and not much in between.</li>
+    </ul>
+
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.6rem">The strengths nobody talks about</h2>
+    <p>AuDHD isn't just a list of struggles. The combination also comes with unique strengths that neither neurotype has alone:</p>
+    <ul>
+      <li><strong>Pattern recognition across domains.</strong> You can see connections that others miss because you're drawing from both analytical (autistic) and big-picture (ADHD) thinking simultaneously.</li>
+      <li><strong>Creative problem-solving.</strong> The autistic side gives you depth. The ADHD side gives you flexibility. Together, you can find solutions that a single neurotype might not reach.</li>
+      <li><strong>Deep empathy.</strong> AuDHDers often feel things intensely — both their own emotions and others'. This can be overwhelming, but it also makes you deeply attuned to the people around you when you have the energy for it.</li>
+      <li><strong>Rapid learning.</strong> When a special interest hits and the hyperfocus kicks in simultaneously, you can learn an extraordinary amount in a short time. That combination is rare and powerful.</li>
+      <li><strong>Adaptability.</strong> Living with constant internal contradiction forces you to become flexible. You learn to pivot, to find workarounds, to try again when something doesn't work. That is resilience, even if it doesn't feel like it.</li>
+    </ul>
+
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.6rem">Strategies that actually work for AuDHD</h2>
+    <p>Standard advice for autistic people often assumes you can stick to routines. Standard advice for ADHD people often assumes you can handle novelty without distress. AuDHD needs a third approach.</p>
+
+    <h3 style="color:var(--text);margin-top:28px;margin-bottom:8px">Flexible routines</h3>
+    <p>Build routines that have room for variation. Instead of "wake up at 7, breakfast at 7:30, shower at 8," try "morning window: wake up between 7 and 8, breakfast within 30 minutes of waking, shower before 9." The structure exists. The timing has give. Both brains get something they need.</p>
+
+    <h3 style="color:var(--text);margin-top:28px;margin-bottom:8px">Interest rotation</h3>
+    <p>Instead of fighting the urge to switch special interests, plan for it. Keep two or three active interests going at once so when one fades, you have a backup ready. The ADHD gets novelty. The autism gets depth.</p>
+
+    <h3 style="color:var(--text);margin-top:28px;margin-bottom:8px">Sensory choice</h3>
+    <p>Build environments you can adjust. Noise-canceling headphones for when you need quiet, and a good playlist for when you need stimulation. Dim lighting options for sensory-sensitive days. Having control over your sensory input makes the unpredictability of AuDHD more manageable.</p>
+
+    <h3 style="color:var(--text);margin-top:28px;margin-bottom:8px">External structure</h3>
+    <p>Don't rely on your brain to hold the structure — outsource it. Visual schedules, phone reminders, a whiteboard, an app that tracks habits. The structure is there when the autistic side needs it. The reminders catch what the ADHD side drops.</p>
+
+    <h3 style="color:var(--text);margin-top:28px;margin-bottom:8px">Compassion for the contradiction</h3>
+    <p>The most important strategy: stop blaming yourself for having conflicting needs. You are not doing AuDHD wrong. AuDHD is inherently contradictory by definition. The goal is not to eliminate the contradiction — it's to build a life flexible enough to hold both parts of you.</p>
+
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.6rem">You are not too much</h2>
+    <p>If you've ever felt like you're "too autistic" for the ADHD community and "too ADHD" for the autistic community — you belong in the AuDHD space. You are not a puzzle that needs solving. You are a brain that contains multitudes, and that is not a design flaw. It's a specific, valid, and often brilliant way of being in the world.</p>
+
+    <p style="margin-top:40px;color:var(--text-light);font-style:italic">The contradiction is not a mistake. It is the shape of your mind. You don't have to pick a side. You get to be both.</p>
+
+    <div style="margin-top:48px;padding-top:24px;border-top:1px solid var(--bg-alt)">
+      <h3 style="color:var(--primary);font-size:1.2rem;margin-bottom:16px">Related posts</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+        <a href="blog-late-diagnosis-women.html" style="text-decoration:none;color:inherit;display:block;background:var(--white);border-radius:var(--radius-sm);padding:20px;box-shadow:var(--shadow);transition:var(--transition)">
+          <h4 style="font-size:1rem;color:var(--primary);margin-bottom:4px">Late Diagnosis in Women</h4>
+          <p style="font-size:0.85rem;color:var(--text-light)">The relief and grief of finally knowing.</p>
+        </a>
+        <a href="blog-functioning-labels.html" style="text-decoration:none;color:inherit;display:block;background:var(--white);border-radius:var(--radius-sm);padding:20px;box-shadow:var(--shadow);transition:var(--transition)">
+          <h4 style="font-size:1rem;color:var(--primary);margin-bottom:4px">Beyond Functioning Labels</h4>
+          <p style="font-size:0.85rem;color:var(--text-light)">Why autistic people deserve better language.</p>
+        </a>
+        <a href="blog-sensory-overload.html" style="text-decoration:none;color:inherit;display:block;background:var(--white);border-radius:var(--radius-sm);padding:20px;box-shadow:var(--shadow);transition:var(--transition)">
+          <h4 style="font-size:1rem;color:var(--primary);margin-bottom:4px">Sensory Overload Is Not a Meltdown</h4>
+          <p style="font-size:0.85rem;color:var(--text-light)">How to tell them apart and what helps.</p>
+        </a>
+      </div>
+    </div>
+    <div class="newsletter-section" style="margin-top:48px">
+      <h3>Get posts by email</h3>
+      <p>Subscribe to the NeuroKind newsletter for new blog posts, news, and community updates.</p>
+      <form action="https://buttondown.email/api/emails/embed-subscribe/neurokindsam" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.email/neurokindsam', 'popupwindow')" class="newsletter-form">
+        <input type="email" name="email" placeholder="you@example.com" required>
+        <input type="submit" value="Subscribe">
+      </form>
+    </div>
+    <div style="margin-top:40px;padding-top:24px;border-top:1px solid var(--bg-alt);display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <span style="color:var(--text-light);font-size:0.95rem">Share this post:</span>
+      <a href="https://twitter.com/intent/tweet?text=AuDHD%3A%20When%20Autism%20and%20ADHD%20Collide&amp;url=https://aneurokind.org/blog-audhd.html&amp;via=neurokindsam" class="social-link" target="_blank" rel="noopener">Twitter / X</a>
+      <a href="https://facebook.com/sharer/sharer.php?u=https://aneurokind.org/blog-audhd.html" class="social-link" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tumblr.com/share/link?url=https://aneurokind.org/blog-audhd.html&amp;name=AuDHD%3A%20When%20Autism%20and%20ADHD%20Collide" class="social-link" target="_blank" rel="noopener">Tumblr</a>
+      <a href="https://reddit.com/submit?title=AuDHD%3A%20When%20Autism%20and%20ADHD%20Collide&amp;url=https://aneurokind.org/blog-audhd.html" class="social-link" target="_blank" rel="noopener">Reddit</a>
+    </div>
+    <a href="blog.html" class="hero-btn" style="display:inline-block;margin-top:40px">&larr; Back to Blog</a>
+  </section>
+
+  <section class="kindness-section">
+    <p class="kindness-text">💗 Let's all be kind!</p>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <ul class="footer-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="footer-socials">
+        <a href="https://tiktok.com/@neurokindsam" class="social-link" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://instagram.com/xneurokindx" class="social-link" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://twitter.com/neurokindsam" class="social-link" target="_blank" rel="noopener">Twitter / X</a>
+        <a href="https://youtube.com/@neurokindsam" class="social-link" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.reddit.com/r/NeuroKind/" class="social-link" target="_blank" rel="noopener">Reddit</a>
+        <a href="https://discord.gg/rpHxVerKh" class="social-link" target="_blank" rel="noopener">Discord</a>
+      </div>
+      <p class="footer-copy">2026 NeuroKind. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
