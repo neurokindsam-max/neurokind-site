@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work, School & Accommodations | Neurokind Resources</title>
+  <meta name="description" content="A guide to navigating work and school as a neurodivergent person — disclosure, accommodations, legal rights, and burnout prevention.">
+  <meta property="og:title" content="Work, School & Accommodations | NeuroKind Resources">
+  <meta property="og:description" content="A guide to navigating work and school as a neurodivergent person — disclosure, accommodations, legal rights, and burnout prevention.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aneurokind.org/resources-work-accommodations.html">
+  <meta property="og:site_name" content="NeuroKind">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Work, School & Accommodations | NeuroKind Resources">
+  <meta name="twitter:description" content="A guide to navigating work and school as a neurodivergent person — disclosure, accommodations, legal rights, and burnout prevention.">
+  <link rel="stylesheet" href="styles.css">
+  <script data-goatcounter="https://neurokind.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">NeuroKind</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#resources" class="active">Resources</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="wiki.html">Wiki</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="donate.html">Donate</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header" style="background:#e0b0ff">
+    <p style="font-size:0.95rem;color:var(--text-light);margin-bottom:8px">Guide</p>
+    <h1>Work, School &amp; Accommodations</h1>
+    <p>Navigating education and employment as a neurodivergent person — disclosure, accommodations, rights, and staying well.</p>
+  </header>
+
+  <section style="max-width:720px">
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.6rem">Disclosure: To Tell or Not to Tell</h2>
+    <p>Deciding whether to disclose your neurodivergence at work or school is deeply personal. There is no right answer — only what feels safest and most supportive for your situation.</p>
+
+    <h3 style="color:var(--text);margin-top:28px;margin-bottom:8px">Reasons you might disclose</h3>
+    <ul style="color:var(--text-light);line-height:1.7;padding-left:24px">
+      <li>You need accommodations to perform your best</li>
+      <li>You want to explain past gaps or challenges in your record</li>
+      <li>You're in a supportive environment and want to be authentic</li>
+      <li>You want to help normalize neurodivergence in your workplace</li>
+    </ul>
+
+    <h3 style="color:var(--text);margin-top:28px;margin-bottom:8px">Reasons you might not disclose</h3>
+    <ul style="color:var(--text-light);line-height:1.7;padding-left:24px">
+      <li>You're in an environment where stigma or discrimination is likely</li>
+      <li>You can meet your needs through informal accommodations without labeling them</li>
+      <li>You're not ready or don't want to educate others about your neurotype</li>
+      <li>You're in a probation period or contract role where stability feels uncertain</li>
+    </ul>
+
+    <p>If you do choose to disclose, you don't need to share everything. You can be specific about what you need without explaining your entire diagnosis. For example: "I work best with written instructions rather than verbal ones" is just as valid as "I'm autistic and I need written instructions."</p>
+
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.6rem">Types of Accommodations</h2>
+    <p>Accommodations are adjustments that remove barriers and let you do your best work. They're not special treatment — they're leveling the playing field.</p>
+
+    <h3 style="color:var(--text);margin-top:28px;margin-bottom:8px">Sensory accommodations</h3>
+    <ul style="color:var(--text-light);line-height:1.7;padding-left:24px">
+      <li>Permission to wear noise-canceling headphones</li>
+      <li>A quiet or private workspace away from high-traffic areas</li>
+      <li>Flexible lighting options (warm lamps, natural light)</li>
+      <li>Ability to work from home on sensory-heavy days</li>
+      <li>Scent-free policy for shared spaces</li>
+    </ul>
+
+    <h3 style="color:var(--text);margin-top:28px;margin-bottom:8px">Schedule & routine accommodations</h3>
+    <ul style="color:var(--text-light);line-height:1.7;padding-left:24px">
+      <li>Flexible start and end times</li>
+      <li>Four-day work weeks or compressed schedules</li>
+      <li>Breaks that you can take when you need them, not just at set times</li>
+      <li>Advance notice of schedule changes whenever possible</li>
+      <li>Extra time on exams or assignments (school)</li>
+    </ul>
+
+    <h3 style="color:var(--text);margin-top:28px;margin-bottom:8px">Communication accommodations</h3>
+    <ul style="color:var(--text-light);line-height:1.7;padding-left:24px">
+      <li>Written instructions for tasks instead of verbal only</li>
+      <li>Agenda shared before meetings so you can prepare</li>
+      <li>Permission to use communication tools (chat, email) instead of calls</li>
+      <li>Clear, direct feedback — no vague suggestions or implied criticism</li>
+      <li>Extra processing time before needing to respond</li>
+    </ul>
+
+    <h3 style="color:var(--text);margin-top:28px;margin-bottom:8px">Executive function accommodations</h3>
+    <ul style="color:var(--text-light);line-height:1.7;padding-left:24px">
+      <li>Check-in meetings for task prioritization and planning</li>
+      <li>Project management tools (Trello, Notion, Asana) used consistently</li>
+      <li>Deadline extensions when burnout or overload hits</li>
+      <li>Reduced multitasking expectations</li>
+      <li>Body-doubling or coworking sessions</li>
+    </ul>
+
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.6rem">How to Request Accommodations</h2>
+    <p>Requesting accommodations can feel intimidating, but you have the right to ask. Here's a step-by-step approach:</p>
+
+    <ol style="color:var(--text-light);line-height:1.7;padding-left:24px">
+      <li><strong>Know what you need.</strong> Before asking, identify the specific barriers you face and what would help. Be as concrete as possible.</li>
+      <li><strong>Know your rights.</strong> Research the laws in your country (ADA in the US, Equality Act in the UK, AODA in Canada). You have legal protection against discrimination.</li>
+      <li><strong>Find the right person.</strong> HR is usually the safest first contact. For school, disability services offices exist specifically for this.</li>
+      <li><strong>Request in writing.</strong> Email creates a paper trail. You can say: "I'm writing to request reasonable accommodations under [law/policy]. Here are the adjustments that would help me succeed in my role."</li>
+      <li><strong>Bring documentation if needed.</strong> Some employers require a letter from your doctor or therapist. You can ask your provider to write a brief letter stating your need for accommodations without disclosing your full diagnosis.</li>
+      <li><strong>Follow up.</strong> If you don't hear back within a reasonable time, follow up politely. Keep records of all communication.</li>
+    </ol>
+
+    <div class="wiki-quote">
+      <strong>Sample request email:</strong> "Hi [Name], I'm writing to request reasonable accommodations under the ADA. I have a neurological condition that affects my sensory processing and executive function. I've found that [specific accommodation] helps me work effectively. I'm happy to provide documentation from my provider if needed. Thank you for your support."
+    </div>
+
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.6rem">Your Legal Rights</h2>
+    <p>While laws vary by country, most developed nations have frameworks protecting neurodivergent people from discrimination and requiring employers and schools to provide reasonable accommodations. In general:</p>
+
+    <ul style="color:var(--text-light);line-height:1.7;padding-left:24px">
+      <li>You cannot be fired or expelled solely for being neurodivergent</li>
+      <li>Employers must engage in an "interactive process" to find reasonable accommodations</li>
+      <li>Accommodations that cause "undue hardship" to the employer can be denied, but this is a high legal bar</li>
+      <li>You have the right to privacy — your diagnosis does not need to be shared broadly</li>
+      <li>Retaliation for requesting accommodations is illegal</li>
+    </ul>
+
+    <p>It can help to consult with a disability rights organization or employment lawyer if you face pushback. Many offer free consultations.</p>
+
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.6rem">Navigating Interviews</h2>
+    <p>Job interviews are notoriously unfriendly to neurodivergent people. They reward quick social processing, eye contact, and scripted answers — all areas that may not be your strengths. Some strategies:</p>
+
+    <ul style="color:var(--text-light);line-height:1.7;padding-left:24px">
+      <li><strong>Ask for the questions in advance.</strong> Many employers will accommodate this if you explain it helps you communicate clearly.</li>
+      <li><strong>Prepare structured answers.</strong> Use the STAR method (Situation, Task, Action, Result) to organize responses.</li>
+      <li><strong>Focus on skills and results.</strong> You don't need to disclose your neurotype in an interview — let your experience speak.</li>
+      <li><strong>Consider accommodations for the interview itself.</strong> You can request a quiet room, extra time, or a written component.</li>
+      <li><strong>Remember it's a two-way street.</strong> You're also evaluating whether the environment is right for you.</li>
+    </ul>
+
+    <h2 style="color:var(--primary);margin-top:40px;font-size:1.6rem">Burnout Prevention at Work and School</h2>
+    <p>Neurodivergent burnout is different from regular exhaustion. It comes from prolonged masking, sensory overload, and executive function demand — and recovery can take months. Prevention is essential:</p>
+
+    <ul style="color:var(--text-light);line-height:1.7;padding-left:24px">
+      <li><strong>Set boundaries early.</strong> It's easier to maintain boundaries than to reinstate them after they've been crossed.</li>
+      <li><strong>Schedule recovery time.</strong> Block out time after demanding meetings, social events, or deadlines.</li>
+      <li><strong>Reduce masking where safe.</strong> Small unmasking — stimming, wearing comfortable clothes, taking breaks — reduces cumulative load.</li>
+      <li><strong>Use your accommodations.</strong> They exist to prevent burnout, not just to help you during it.</li>
+      <li><strong>Know your limits.</strong> Track your energy and notice patterns. If you crash every semester or quarter, your schedule may need restructuring.</li>
+      <li><strong>Have a sick-day plan.</strong> Know what counts as "too much" and what you'll do when you get there. Pre-written emails explaining you need a mental health day can be a lifeline.</li>
+    </ul>
+
+    <p style="margin-top:40px;color:var(--text-light);font-style:italic">You don't have to prove your worth by pushing yourself past your limits. Accommodation is not a favor — it's how access works. You deserve to be in spaces that let you thrive, not just survive.</p>
+
+    <div style="margin-top:40px;display:flex;gap:12px;flex-wrap:wrap">
+      <a href="resources-building-community.html" class="hero-btn" style="display:inline-block">&larr; Previous: Building Community</a>
+      <a href="index.html#resources" class="hero-btn" style="display:inline-block;background:var(--text-light)">All Resources</a>
+    </div>
+  </section>
+
+  <section class="kindness-section">
+    <p class="kindness-text">💗 Let's all be kind!</p>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <ul class="footer-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="wiki.html">Wiki</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-socials">
+        <a href="https://tiktok.com/@neurokindsam" class="social-link" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://instagram.com/xneurokindx" class="social-link" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://twitter.com/neurokindsam" class="social-link" target="_blank" rel="noopener">Twitter / X</a>
+        <a href="https://youtube.com/@neurokindsam" class="social-link" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.reddit.com/r/NeuroKind/" class="social-link" target="_blank" rel="noopener">Reddit</a>
+        <a href="https://discord.gg/rpHxVerKh" class="social-link" target="_blank" rel="noopener">Discord</a>
+      </div>
+      <p class="footer-copy">2026 NeuroKind. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
